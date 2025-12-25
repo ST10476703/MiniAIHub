@@ -1,0 +1,10 @@
+You: hy
+Bot: Interesting!
+You: what are you
+Bot: Wow, I didn't know that.
+You: hy
+AI: Tell me more.
+You: i am sad
+AI: I’m sorry to hear that.
+You: i am happy
+AI: Love that energy.
